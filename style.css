@@ -1,0 +1,323 @@
+/* ==========================
+   GLOBAL STYLE
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    color:#333;
+    background:#fff;
+    line-height:1.7;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+a{
+    text-decoration:none;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+/* ==========================
+NAVBAR
+========================== */
+
+.navbar{
+    transition:.4s;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.navbar-brand{
+    font-size:28px;
+    font-weight:700;
+    color:#fff !important;
+}
+
+.nav-link{
+    color:white !important;
+    margin-left:15px;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#dc3545 !important;
+}
+
+/* ==========================
+HERO SECTION
+========================== */
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url('../images/hero.jpg');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+}
+
+.hero h1{
+    font-size:65px;
+    font-weight:700;
+}
+
+.hero p{
+    font-size:20px;
+    max-width:700px;
+    margin:auto;
+}
+
+.hero .btn{
+    padding:14px 35px;
+    border-radius:30px;
+    margin-top:20px;
+}
+
+/* ==========================
+SECTION TITLE
+========================== */
+
+section{
+    padding:90px 0;
+}
+
+section h2{
+    font-size:40px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+/* ==========================
+ABOUT
+========================== */
+
+.about img{
+    border-radius:15px;
+}
+
+.about h3{
+    font-weight:600;
+}
+
+.counter{
+    text-align:center;
+    margin-top:30px;
+}
+
+.counter h2{
+    color:#dc3545;
+    font-size:45px;
+}
+
+/* ==========================
+CARDS
+========================== */
+
+.card{
+    border:none;
+    overflow:hidden;
+    transition:.4s;
+    border-radius:15px;
+}
+
+.card img{
+    height:240px;
+    object-fit:cover;
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 15px 40px rgba(0,0,0,.2);
+
+}
+
+.card-title{
+
+    font-weight:600;
+
+}
+
+.btn-danger{
+
+    border-radius:30px;
+    padding:10px 25px;
+
+}
+
+/* ==========================
+GALLERY
+========================== */
+
+.gallery img{
+
+    border-radius:12px;
+    transition:.4s;
+    cursor:pointer;
+
+}
+
+.gallery img:hover{
+
+    transform:scale(1.08);
+
+}
+
+/* ==========================
+TIMELINE
+========================== */
+
+.timeline{
+
+    position:relative;
+    margin-top:60px;
+
+}
+
+.timeline::before{
+
+    content:'';
+    position:absolute;
+    left:50%;
+    width:4px;
+    height:100%;
+    background:#dc3545;
+
+}
+
+.timeline-item{
+
+    margin-bottom:60px;
+
+}
+
+/* ==========================
+SEARCH BOX
+========================== */
+
+.search-box{
+
+    max-width:500px;
+    margin:auto;
+
+}
+
+.search-box input{
+
+    border-radius:30px;
+    padding:14px 20px;
+
+}
+
+/* ==========================
+CONTACT
+========================== */
+
+.contact form{
+
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 25px rgba(0,0,0,.1);
+
+}
+
+.form-control{
+
+    border-radius:10px;
+
+}
+
+/* ==========================
+FOOTER
+========================== */
+
+footer{
+
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:30px 0;
+
+}
+
+footer a{
+
+    color:white;
+
+}
+
+footer a:hover{
+
+    color:#dc3545;
+
+}
+
+/* ==========================
+BACK TO TOP
+========================== */
+
+#topBtn{
+
+    position:fixed;
+    bottom:30px;
+    right:30px;
+    display:none;
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    background:#dc3545;
+    color:white;
+    cursor:pointer;
+    z-index:999;
+
+}
+
+#topBtn:hover{
+
+    background:#bb2d3b;
+
+}
+
+/* ==========================
+ANIMATION
+========================== */
+
+.fade-up{
+
+    animation:fadeUp 1s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
